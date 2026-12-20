@@ -8,3 +8,5 @@ dev/
 src/webrtc
 src/libfvad
 
+audio.opus.Rcheck/
+*.tar.gz
