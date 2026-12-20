@@ -64,7 +64,8 @@ SOURCES = init.c \
   opus-tools/src/flac.c \
   opus-tools/src/opus_header.c \
   opus-tools/src/wav_io.c \
-  opus-tools/src/wave_out.c    
+  opus-tools/src/wave_out.c
+  #opus-tools/src/opusdec.c \
   #opus-tools/src/info_opus.c \
   #opus-tools/src/opusinfo.c \
   #opus-tools/src/opusenc.c \
@@ -73,5 +74,6 @@ SOURCES = init.c \
   #opus-tools/src/tagcompare.c \
   #opus-tools/src/resample.c \
 
+#SOURCES += opus-tools/win32/unicode_support.c
 OBJECTS = $(SOURCES:.c=.o)  
 
