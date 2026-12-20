@@ -3,3 +3,8 @@
 .github
 LICENSE$
 dev/
+
+^\.git$
+^\.github$
+\.Rcheck$
+\.tar\.gz$
